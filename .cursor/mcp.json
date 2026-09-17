@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "salesforce": {
+      "url": "https://app-mcp-salesforce-prod-j6a1bj7j.azurewebsites.net/mcp"
+    }
+  }
+}
